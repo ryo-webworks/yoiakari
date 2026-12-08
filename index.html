@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>宵灯 YOIAKARI｜表参道のカフェ＆バー（サンプルサイト）</title>
+  <meta name="description" content="表参道のカフェ＆バー「宵灯 YOIAKARI」。昼はカフェ、夜はバー。※架空のお店のサンプルサイトです。">
+  <meta name="theme-color" content="#1c1a18">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231c1a18'/%3E%3Ctext x='32' y='47' font-size='44' text-anchor='middle' fill='%23c9a96e' font-family='Hiragino Mincho ProN,Yu Mincho,serif'%3E宵%3C/text%3E%3C/svg%3E">
+  <script>if (window.matchMedia && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#top" aria-label="宵灯 YOIAKARI トップへ">
+      <span class="logo-ja">宵灯</span>
+      <span class="logo-en">YOIAKARI</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">≡</button>
+    <nav class="global-nav" id="global-nav" aria-label="メインメニュー">
+      <ul>
+        <li><a href="#concept">コンセプト</a></li>
+        <li><a href="#menu">メニュー</a></li>
+        <li><a href="#news">お知らせ</a></li>
+        <li><a href="#access">アクセス</a></li>
+        <li><a href="#reserve">ご予約</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <p class="hero-en">COFFEE &amp; BAR / OMOTESANDO</p>
+        <h1 class="hero-copy">夜まで続く、<br>深煎りの時間。</h1>
+        <p class="hero-sub">昼は<wbr>珈琲の<wbr>香りに、<wbr>夜は<wbr>静かな<wbr>灯りに<wbr>包まれて。</p>
+        <a class="btn" href="#reserve">ご予約</a>
+      </div>
+    </section>
+
+    <section class="daynight" id="daynight" aria-label="昼から夜へ">
+      <div class="daynight-sticky">
+        <div class="dn-panel dn-day">
+          <picture class="dn-photo">
+            <source media="(max-width: 767px)" srcset="images/coffee-tall.jpg" width="900" height="1350">
+            <img src="images/coffee.jpg" width="1440" height="810" loading="lazy" alt="ドリッパーにゆっくりとお湯を注ぐ、ハンドドリップのコーヒー">
+          </picture>
+          <div class="dn-shade" aria-hidden="true"></div>
+          <div class="dn-text">
+            <p class="dn-copy">昼は、<wbr>珈琲の香りに。</p>
+            <p class="dn-hours">CAFE 9:00–18:00</p>
+          </div>
+        </div>
+        <div class="dn-panel dn-night">
+          <picture class="dn-photo">
+            <source media="(max-width: 767px)" srcset="images/bar-counter-tall.jpg" width="900" height="1350">
+            <img src="images/bar-counter.jpg" width="1440" height="810" loading="lazy" alt="大理石のバーカウンターとスツールが並ぶ、落ち着いた夜のバー">
+          </picture>
+          <div class="dn-shade" aria-hidden="true"></div>
+          <div class="dn-text">
+            <p class="dn-copy">夜は、<wbr>静かな灯りに。</p>
+            <p class="dn-hours">BAR 18:00–23:00</p>
+          </div>
+        </div>
+        <div class="dn-tint" aria-hidden="true"></div>
+        <div class="dn-progress" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section" id="concept">
+      <h2 class="section-title" data-reveal><span class="section-en">CONCEPT</span>コンセプト</h2>
+      <p class="concept-lead" data-reveal>昼は<wbr>珈琲の<wbr>香りの中で、<wbr>夜は<wbr>静かな<wbr>灯りの<wbr>そばで。<br>同じ席で、<wbr>一日の<wbr>移り変わりを<wbr>ゆっくり<wbr>味わえる<wbr>場所です。</p>
+      <p class="concept-text" data-reveal>表参道の<wbr>大通りから<wbr>一本<wbr>入った<wbr>路地の<wbr>一角に、<wbr>小さな<wbr>店を<wbr>構えています。<br>昼は<wbr>大きな<wbr>窓から<wbr>光が<wbr>差しこむ<wbr>カフェとして、<wbr>夕暮れからは<wbr>照明を<wbr>落として<wbr>バーとして。<br>仕事の<wbr>合間にも、<wbr>一日の<wbr>終わりにも、<wbr>ふらりと<wbr>立ち寄れる<wbr>場所で<wbr>ありたいと<wbr>考えています。</p>
+      <ul class="concept-points">
+        <li class="concept-point" data-reveal>
+          <figure class="photo concept-photo">
+            <img src="images/concept-beans.jpg" alt="深煎りの珈琲豆を間近で写した写真" width="900" height="1353" loading="lazy">
+          </figure>
+          <div class="concept-body">
+            <span class="point-num">01</span>
+            <h3 class="point-title">豆の選び方</h3>
+            <p class="point-text">香りとコクの深さを大切に、深煎りに向く豆を中心に選んでいます。同じ深煎りでも、産地や農園によって甘さや苦みの表情はさまざま。鮮度を保てるよう焙煎所から少量ずつ仕入れ、季節ごとに顔ぶれを入れ替えています。毎週の味見を重ねて、その時季にいちばん落ち着く一杯を決めています。</p>
+          </div>
+        </li>
+        <li class="concept-point" data-reveal>
+          <figure class="photo concept-photo">
+            <img src="images/concept-drip.jpg" alt="ケトルからドリッパーへお湯を注ぎ、ハンドドリップで珈琲をいれている様子" width="900" height="1350" loading="lazy">
+          </figure>
+          <div class="concept-body">
+            <span class="point-num">02</span>
+            <h3 class="point-title">一杯ずつハンドドリップ</h3>
+            <p class="point-text">注文を受けてから豆を挽き、一杯ずつハンドドリップでいれています。湯温は90℃前後を目安に、蒸らしの時間や注ぐ速さを、その日の豆の状態に合わせて少しずつ調整。ふくらんだ粉から香りがゆっくり立ちのぼるまでの数分間も、お店での楽しみのひとつとして味わってください。</p>
+          </div>
+        </li>
+        <li class="concept-point" data-reveal>
+          <figure class="photo concept-photo">
+            <img src="images/concept-night.jpg" alt="暗がりの中、やわらかな光を受けて琥珀色に輝く、丸い氷の入ったウイスキーのグラス" width="900" height="1260" loading="lazy">
+          </figure>
+          <div class="concept-body">
+            <span class="point-num">03</span>
+            <h3 class="point-title">夜は、珈琲とお酒を</h3>
+            <p class="point-text">夜の看板は、深煎りの珈琲の香りをウイスキーに重ねた「珈琲のカクテル」。昼に淹れている豆を、夜はお酒と合わせてお出しします。ほかにも、香りを選んで仕上げるクラフトジントニック、ロックやハイボールで楽しむウイスキー、グラスワインをご用意。お酒が苦手な方には、季節の果実とスパイスで作るノンアルコールの「宵灯」をどうぞ。</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="menu">
+      <h2 class="section-title" data-reveal><span class="section-en">MENU</span>メニュー</h2>
+      <div class="menu-tabs" data-reveal role="tablist" aria-label="メニューの時間帯">
+        <button class="menu-tab" type="button" role="tab" id="tab-day" data-tab="day" aria-selected="true" aria-controls="panel-day">DAY</button>
+        <button class="menu-tab" type="button" role="tab" id="tab-night" data-tab="night" aria-selected="false" aria-controls="panel-night" tabindex="-1">NIGHT</button>
+      </div>
+
+      <div class="menu-panel" role="tabpanel" id="panel-day" data-panel="day" aria-labelledby="tab-day">
+        <figure class="photo menu-photo" data-reveal>
+          <img src="images/coffee.jpg" width="1440" height="810" loading="lazy" alt="暗い茶色の背景の中で、ドリッパーにゆっくりとお湯を注ぐハンドドリップのコーヒー">
+        </figure>
+        <p class="menu-hours">DAY　9:00–18:00</p>
+        <h3 class="menu-group">COFFEE</h3>
+        <ul class="menu-list">
+          <li class="menu-item"><div class="menu-name">宵灯ブレンド<small>Yoiakari Blend</small><span class="menu-desc">深煎りのやわらかな苦みと甘い余韻</span></div><span class="menu-price">¥850</span></li>
+          <li class="menu-item"><div class="menu-name">ハンドドリップ（本日の豆）<small>Today's Drip</small><span class="menu-desc">日替わりの豆を一杯ずつ</span></div><span class="menu-price">¥1,100</span></li>
+          <li class="menu-item"><div class="menu-name">カフェラテ<small>Café Latte</small></div><span class="menu-price">¥950</span></li>
+          <li class="menu-item"><div class="menu-name">アイスコーヒー<small>Iced Coffee</small><span class="menu-desc">水出しでじっくり抽出</span></div><span class="menu-price">¥900</span></li>
+          <li class="menu-item"><div class="menu-name">エスプレッソトニック<small>Espresso Tonic</small></div><span class="menu-price">¥1,000</span></li>
+        </ul>
+        <h3 class="menu-group">LIGHT FOOD</h3>
+        <ul class="menu-list">
+          <li class="menu-item"><div class="menu-name">厚切りバタートースト<small>Butter Toast</small><span class="menu-desc">発酵バターと蜂蜜を添えて</span></div><span class="menu-price">¥1,200</span></li>
+          <li class="menu-item"><div class="menu-name">ベイクドチーズケーキ<small>Baked Cheesecake</small></div><span class="menu-price">¥1,100</span></li>
+          <li class="menu-item"><div class="menu-name">ミックスサンドイッチ<small>Mixed Sandwich</small><span class="menu-desc">卵と季節の野菜</span></div><span class="menu-price">¥1,500</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-panel" role="tabpanel" id="panel-night" data-panel="night" aria-labelledby="tab-night" hidden>
+        <figure class="photo menu-photo">
+          <img src="images/bar-counter.jpg" width="1440" height="810" loading="lazy" alt="大理石のバーカウンターとスツールが並ぶ、落ち着いた夜のバーの店内">
+        </figure>
+        <p class="menu-hours">NIGHT　18:00–23:00</p>
+        <h3 class="menu-group">DRINK</h3>
+        <ul class="menu-list">
+          <li class="menu-item"><div class="menu-name">珈琲のカクテル<small>Coffee Cocktail</small><span class="menu-desc">深煎りの香りをウイスキーに重ねて</span></div><span class="menu-price">¥1,800</span></li>
+          <li class="menu-item"><div class="menu-name">クラフトジントニック<small>Craft Gin &amp; Tonic</small></div><span class="menu-price">¥1,500</span></li>
+          <li class="menu-item"><div class="menu-name">赤ワイン（グラス）<small>Red Wine</small></div><span class="menu-price">¥1,600</span></li>
+          <li class="menu-item"><div class="menu-name">ウイスキー（ロック／ハイボール）<small>Whisky</small></div><span class="menu-price">¥1,700</span></li>
+          <li class="menu-item"><div class="menu-name">ノンアルコール・宵灯<small>Zero Proof</small><span class="menu-desc">季節の果実とスパイス</span></div><span class="menu-price">¥1,300</span></li>
+        </ul>
+        <h3 class="menu-group">SMALL PLATES</h3>
+        <ul class="menu-list">
+          <li class="menu-item"><div class="menu-name">チーズの盛り合わせ<small>Cheese Plate</small></div><span class="menu-price">¥1,800</span></li>
+          <li class="menu-item"><div class="menu-name">ミックスナッツのロースト<small>Roasted Nuts</small></div><span class="menu-price">¥900</span></li>
+          <li class="menu-item"><div class="menu-name">生ハムとオリーブ<small>Prosciutto &amp; Olives</small></div><span class="menu-price">¥1,600</span></li>
+        </ul>
+      </div>
+      <p class="menu-note">価格はすべて税込です。（架空のメニューです）</p>
+    </section>
+
+    <section class="section" id="news">
+      <h2 class="section-title" data-reveal><span class="section-en">NEWS</span>お知らせ</h2>
+      <figure class="photo news-photo" data-reveal>
+        <img src="images/cocktail.jpg" width="1600" height="1067" loading="lazy" alt="暗いバーカウンターに置かれた、一杯のカクテル">
+      </figure>
+      <ul class="news-list" data-reveal>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-12-01">2026.12.01</time>
+          <p class="news-title">年末年始の営業時間のお知らせ</p>
+          <p class="news-body">12月31日は18:00で閉店、1月1日〜3日はお休みをいただきます。（架空のお知らせです）</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-11-20">2026.11.20</time>
+          <p class="news-title">夜の限定メニューが始まりました</p>
+          <p class="news-body">冬の夜にあわせた、珈琲とウイスキーのカクテルをご用意しています。</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-11-05">2026.11.05</time>
+          <p class="news-title">季節のコーヒーが入りました</p>
+          <p class="news-body">この季節におすすめの、深煎りのハンドドリップを日替わりでお出しします。</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="access">
+      <h2 class="section-title" data-reveal><span class="section-en">ACCESS</span>アクセス</h2>
+      <div class="access-grid" data-reveal>
+        <div class="access-info">
+          <dl class="access-list">
+            <div class="access-row">
+              <dt>営業時間</dt>
+              <dd>カフェ 9:00〜18:00<br>バー 18:00〜23:00</dd>
+            </div>
+            <div class="access-row">
+              <dt>定休日</dt>
+              <dd>不定休<span class="nowrap">（架空）</span></dd>
+            </div>
+            <div class="access-row">
+              <dt>住所</dt>
+              <dd>東京都渋谷区神宮前〇-〇-〇<span class="nowrap">（架空）</span></dd>
+            </div>
+            <div class="access-row">
+              <dt>アクセス</dt>
+              <dd>東京メトロ 表参道駅から徒歩5分<span class="nowrap">（架空）</span></dd>
+            </div>
+            <div class="access-row">
+              <dt>電話</dt>
+              <dd>03-0000-0000<span class="nowrap">（架空）</span></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="access-map">
+          <iframe src="https://maps.google.com/maps?q=表参道駅&amp;z=16&amp;output=embed" title="表参道駅周辺の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="100%" height="320"></iframe>
+          <p class="map-note">※地図は表参道駅周辺を表示しています</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reserve">
+      <h2 class="section-title" data-reveal><span class="section-en">RESERVATION</span>ご予約</h2>
+      <div class="form-wrap" data-reveal>
+        <p class="form-notice">※架空のお店のサンプルサイトです。予約は送信されません</p>
+        <form class="demo-form" data-demo-form>
+          <div class="form-row form-row-3">
+            <div class="form-field">
+              <label for="rsv-date">日付</label>
+              <input type="date" id="rsv-date" name="date" required>
+            </div>
+            <div class="form-field">
+              <label for="rsv-time">時間</label>
+              <select id="rsv-time" name="time" required>
+                <option value="">選択してください</option>
+                <optgroup label="カフェ（9:00〜18:00）">
+                  <option value="9:00">9:00</option>
+                  <option value="9:30">9:30</option>
+                  <option value="10:00">10:00</option>
+                  <option value="10:30">10:30</option>
+                  <option value="11:00">11:00</option>
+                  <option value="11:30">11:30</option>
+                  <option value="12:00">12:00</option>
+                  <option value="12:30">12:30</option>
+                  <option value="13:00">13:00</option>
+                  <option value="13:30">13:30</option>
+                  <option value="14:00">14:00</option>
+                  <option value="14:30">14:30</option>
+                  <option value="15:00">15:00</option>
+                  <option value="15:30">15:30</option>
+                  <option value="16:00">16:00</option>
+                  <option value="16:30">16:30</option>
+                  <option value="17:00">17:00</option>
+                  <option value="17:30">17:30</option>
+                </optgroup>
+                <optgroup label="バー（18:00〜23:00）">
+                  <option value="18:00">18:00</option>
+                  <option value="18:30">18:30</option>
+                  <option value="19:00">19:00</option>
+                  <option value="19:30">19:30</option>
+                  <option value="20:00">20:00</option>
+                  <option value="20:30">20:30</option>
+                  <option value="21:00">21:00</option>
+                  <option value="21:30">21:30</option>
+                  <option value="22:00">22:00</option>
+                  <option value="22:30">22:30</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="rsv-party">人数</label>
+              <select id="rsv-party" name="party" required>
+                <option value="">選択</option>
+                <option value="1">1名</option><option value="2">2名</option><option value="3">3名</option><option value="4">4名</option>
+                <option value="5">5名</option><option value="6">6名</option><option value="7">7名</option><option value="8">8名</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="rsv-name">お名前</label>
+            <input type="text" id="rsv-name" name="name" autocomplete="name" required>
+          </div>
+          <p class="form-hint">ご連絡先は電話かメールのどちらか一方で大丈夫です。</p>
+          <div class="form-row form-row-2">
+            <div class="form-field">
+              <label for="rsv-tel">電話番号</label>
+              <input type="tel" id="rsv-tel" name="tel" autocomplete="tel" data-contact-either>
+            </div>
+            <div class="form-field">
+              <label for="rsv-email">メールアドレス</label>
+              <input type="email" id="rsv-email" name="email" autocomplete="email" data-contact-either>
+            </div>
+          </div>
+          <button class="btn form-submit" type="submit" disabled>予約する</button>
+        </form>
+        <p class="form-done" role="status" tabindex="-1" hidden>送信しました（※サンプルのため実際には送られません）</p>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2 class="section-title" data-reveal><span class="section-en">CONTACT</span>お問い合わせ</h2>
+      <div class="form-wrap" data-reveal>
+        <p class="form-notice">※架空のお店のサンプルサイトです。お問い合わせは送信されません</p>
+        <form class="demo-form" data-demo-form>
+          <div class="form-field">
+            <label for="ct-name">お名前</label>
+            <input type="text" id="ct-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="ct-email">メールアドレス</label>
+            <input type="email" id="ct-email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form-field">
+            <label for="ct-message">お問い合わせ内容</label>
+            <textarea id="ct-message" name="message" rows="6" required></textarea>
+          </div>
+          <button class="btn form-submit" type="submit" disabled>送信する</button>
+        </form>
+        <p class="form-done" role="status" tabindex="-1" hidden>送信しました（※サンプルのため実際には送られません）</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-logo">宵灯 <span>YOIAKARI</span></p>
+    <p class="footer-note">※架空のお店のサンプルサイトです</p>
+    <p class="footer-credit">写真：Meli System / Beau Carpenter / Intricate Explorer / Milan Trninic / Bozhin Karaivanov / Nadia Valko / Stefanie Jockschat（<a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>）</p>
+    <p class="footer-copy">&copy; 宵灯 YOIAKARI</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
